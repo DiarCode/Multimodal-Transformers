@@ -1,0 +1,21 @@
+{
+  "models": [
+    {
+      "model_id": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+      "accuracy": 0.9376,
+      "top3_accuracy": 0.9897,
+      "macro_f1": 0.937424681455034,
+      "throughput_images_per_second": 164.76592399285212,
+      "runtime_seconds": 60.692161083221436
+    },
+    {
+      "model_id": "openai/clip-vit-base-patch32",
+      "accuracy": 0.8821,
+      "top3_accuracy": 0.9746,
+      "macro_f1": 0.8814354018514491,
+      "throughput_images_per_second": 158.2247387596733,
+      "runtime_seconds": 63.201241970062256
+    }
+  ],
+  "best_model": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K"
+}
